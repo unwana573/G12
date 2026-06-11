@@ -1,0 +1,227 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:white;
+    border-bottom:2px solid #ddd;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:50px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+}
+
+.contact-btn{
+    background:#006400;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+
+.main-container{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.left-section{
+    flex:3;
+}
+
+.property-card{
+    display:flex;
+    background:white;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ddd;
+}
+
+.property-card img{
+    width:180px;
+    height:150px;
+    object-fit:cover;
+    margin-right:20px;
+}
+
+.content h2{
+    margin-bottom:15px;
+}
+
+.right-section{
+    flex:2;
+    background:url("apartment.jpg");
+    background-size:cover;
+    background-position:center;
+    min-height:500px;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    color:white;
+    padding:40px;
+}
+
+.overlay h1{
+    margin-top:50px;
+    margin-bottom:20px;
+}
+
+.overlay button{
+    margin-top:20px;
+    padding:12px 25px;
+    background:orange;
+    border:none;
+    color:white;
+    cursor:pointer;
+}
+
+/* Properties */
+
+.page-title{
+    text-align:center;
+    padding:40px;
+}
+
+.property-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:15px;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+
+.about-hero{
+    height:80vh;
+    background:url("villa.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.about-overlay{
+    background:rgba(0,0,0,0.6);
+    color:rgb(236, 220, 220);
+    padding:40px;
+    width:70%;
+    text-align:center;
+    border-radius:10px;
+}
+
+.about-overlay h1{
+    margin-bottom:20px;
+}
+
+
+.contact-section{
+    width:70%;
+    margin:40px auto;
+    background:rgb(237, 215, 215);
+    padding:30px;
+    border-radius:10px;
+}
+
+.contact-section h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:12px;
+}
+
+.contact-form button{
+    background:#006400;
+    color:rgb(216, 193, 193);
+    border:none;
+    padding:12px;
+    cursor:pointer;
+}
+
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+.main-container{
+    flex-direction:column;
+}
+
+.property-card{
+    flex-direction:column;
+}
+
+.property-card img{
+    width:100%;
+    margin-bottom:15px;
+}
+
+.about-overlay,
+.contact-section{
+    width:90%;
+}
+}
